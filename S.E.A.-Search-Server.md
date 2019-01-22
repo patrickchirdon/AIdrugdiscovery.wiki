@@ -8,4 +8,5 @@ The researchers then used a statistical model to rank the significance of each s
 
 The following statistical tests were used: Zscore, Pvalue of the Zscore, Qvalue (FDR corrected P value for significance across comparisons), and Evalue (Bonferooni correction across comparisons)
 
+According to the authors, there is a 50% prediction success rate.
  
