@@ -1,6 +1,10 @@
 http://www.bprc.ac.cn/space
 
-Anatomical Therapeutic Chemical (ATC) classification is the way the World Health Organization classifies uses for drugs according to organ system, therapeutic use, and chemical properties.  The idea for the server is based on the idea that compounds with similar chemical properties may have similar medical uses.  The algorithm makes use of the following scores:
+Anatomical Therapeutic Chemical (ATC) classification is the way the World Health Organization classifies uses for drugs according to organ system, therapeutic use, and chemical properties. 
+
+https://en.wikipedia.org/wiki/Anatomical_Therapeutic_Chemical_Classification_System
+
+The idea for the server is based on the idea that compounds with similar chemical properties may have similar medical uses.  The algorithm makes use of the following scores:
 
 FP2 fingerprint similarity
 Functional Group similarity
