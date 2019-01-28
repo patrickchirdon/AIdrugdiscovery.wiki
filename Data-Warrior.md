@@ -12,12 +12,6 @@ Data Warrior--
 
 http://www.openmolecules.org/help/chemistry.html#EvolutionaryLibraries
 
-DataWarrior User Manual - www.openmolecules.org
-www.openmolecules.org
-DataWarrior was designed from the outset as a chemistry aware data analysis and visualization platform. Its built-in chemistry intelligence allows working with chemical structures as easily as with alphanumerical data. Rows may be filtered based on whether molecules contain certain sub-structures or on various kinds of molecule similarities.
-
-
-
 Evolutionary library- 
 
 
